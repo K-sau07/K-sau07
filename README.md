@@ -33,7 +33,7 @@ I hold it to a benchmark I built and published. 0.95 hop recall on the repo I tu
 <p>
 <a href="https://watchdog-sand.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-watchdog-dark.svg"><img src="./assets/card-watchdog-light.svg" width="49%" alt="Watchdog: new job postings from Greenhouse, Lever and Ashby"></picture></a>
 &nbsp;
-<a href="https://ghost-os-pied.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ghostos-dark.svg"><img src="./assets/card-ghostos-light.svg" width="49%" alt="Ghost OS: my portfolio as an operating system"></picture></a>
+<a href="https://www.saurabhkashyap.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-saurabhos-dark.svg"><img src="./assets/card-saurabhos-light.svg" width="49%" alt="SaurabhOS: my portfolio as an operating system"></picture></a>
 </p>
 
 <p>
@@ -64,4 +64,4 @@ I hold it to a benchmark I built and published. 0.95 hop recall on the repo I tu
 
 ---
 
-<sub>Java · Spring · Python · TypeScript · Postgres · AWS &nbsp;&nbsp;|&nbsp;&nbsp; [reposensei.com](https://reposensei.com) · [LinkedIn](https://www.linkedin.com/in/saurabh-kashyap-b5a4ab22a/) · [saurabh.k@itjobinbox.com](mailto:saurabh.k@itjobinbox.com) &nbsp;&nbsp;|&nbsp;&nbsp; Open to software engineering roles. Boston, happy to relocate.</sub>
+<sub>Java · Spring · Python · TypeScript · Postgres · AWS &nbsp;&nbsp;|&nbsp;&nbsp; [saurabhkashyap.me](https://www.saurabhkashyap.me) · [reposensei.com](https://reposensei.com) · [LinkedIn](https://www.linkedin.com/in/saurabh-kashyap-b5a4ab22a/) · [saurabh.k@itjobinbox.com](mailto:saurabh.k@itjobinbox.com) &nbsp;&nbsp;|&nbsp;&nbsp; Open to software engineering roles. Boston, happy to relocate.</sub>
