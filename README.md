@@ -64,4 +64,4 @@ I hold it to a benchmark I built and published. 0.95 hop recall on the repo I tu
 
 ---
 
-<sub>Java · Spring · Python · TypeScript · Postgres · AWS &nbsp;&nbsp;|&nbsp;&nbsp; [saurabhkashyap.me](https://www.saurabhkashyap.me) · [reposensei.com](https://reposensei.com) · [LinkedIn](https://www.linkedin.com/in/saurabhkashyapswe) · [kashyap.sau@northeastern.edu](mailto:kashyap.sau@northeastern.edu) &nbsp;&nbsp;|&nbsp;&nbsp; Open to software engineering roles. Boston, happy to relocate.</sub>
+<sub>Java · Spring · Python · TypeScript · Postgres · AWS &nbsp;&nbsp;|&nbsp;&nbsp; [saurabhkashyap.me](https://www.saurabhkashyap.me) · [reposensei.com](https://reposensei.com) · [LinkedIn](https://www.linkedin.com/in/saurabhkashyapswe) · [kashyap.sau@northeastern.edu](mailto:kashyap.sau@northeastern.edu) · [book a call](https://cal.com/saurabhkashyap) &nbsp;&nbsp;|&nbsp;&nbsp; Open to software engineering roles. Boston, happy to relocate.</sub>
